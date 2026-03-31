@@ -1,0 +1,5 @@
+[package]
+name = "aevum"
+version = "0.1.0"
+edition = "2021"
+description = "A high-performance vector database with HNSW indexing"

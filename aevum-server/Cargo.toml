@@ -1,0 +1,7 @@
+[package]
+name = "aevum-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aevum = { path = "../aevum" }
